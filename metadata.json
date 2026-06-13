@@ -1,0 +1,6 @@
+{
+  "name": "Lumio",
+  "description": "The operating system for modern Lumio work - A beautiful, high-fidelity platform designed for team focus, workflow automation, and collaborative workspace synergy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
